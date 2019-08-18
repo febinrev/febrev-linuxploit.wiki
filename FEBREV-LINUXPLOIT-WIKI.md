@@ -10,4 +10,6 @@ after running the installer it will automatically start the FEBREV-LINUXPLOIT fr
 
 You can also run the framework by just typing   " frlinuxploit " anywhere in the terminal
 
-## [checkout for the tool's tutorial ](https://null-byte.wonderhowto.com/forum/hacking-linux-systems-by-linux-using-febrev-linuxploit-framework-hack-hacker-0203568/)
+tutorial link below............
+
+## [checkout for the tool's tutorial in my nullbyte article](https://null-byte.wonderhowto.com/forum/hacking-linux-systems-by-linux-using-febrev-linuxploit-framework-hack-hacker-0203568/)
